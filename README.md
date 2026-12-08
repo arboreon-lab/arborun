@@ -111,3 +111,5 @@ Arborun
    ├─ 具体测试和宿主实测状态见 docs/mcp-verification.md。
    └─ 开源方向不变；许可证仍待选定，未自动创建公开 Release。
 ```
+
+[贡献指南](CONTRIBUTING.md)
